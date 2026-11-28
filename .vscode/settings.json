@@ -1,3 +1,17 @@
+// {
+//     "workbench.colorTheme": "Dark Modern"
+// }
 {
-    "workbench.colorTheme": "Dark Modern with IDLE Python"
+  "[python]": {
+    "editor.fontFamily": "Menlo, monospace",
+    "editor.semanticHighlighting.enabled": false
+  },
+  "workbench.colorCustomizations": {
+
+  },
+  "workbench.colorTheme": "Dark Modern with IDLE Python",
+  "theme-by-language.themes": {
+    "*": "Dark Modern",
+    "python": "Dark Modern with IDLE Python"
+  }
 }
